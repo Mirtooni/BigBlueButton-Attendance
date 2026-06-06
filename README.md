@@ -59,7 +59,7 @@ python --version
 
 **Option A — Clone with Git:**
 ```bash
-git clone https://github.com/YOUR_USERNAME/bbb-attendance.git
+git clone https://github.com/Mirtoni/bbb-attendance.git
 cd bbb-attendance
 ```
 
@@ -154,7 +154,7 @@ OUTPUT_CSV = "attendance.csv"   # Output file name
 - Make sure the Participants panel on the left side of BBB is open and visible
 - Do not minimize or hide the browser window
 
-**Persian/Arabic names show as garbage in Excel:**
+**Persian/Arabic names show in Excel:**
 - The CSV is saved with `UTF-8 BOM` encoding which Excel reads correctly
 - If you still see issues, open Excel → Data → From Text/CSV → select the file → choose UTF-8 encoding
 
